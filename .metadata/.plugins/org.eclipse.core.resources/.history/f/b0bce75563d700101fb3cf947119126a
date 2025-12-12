@@ -1,0 +1,11 @@
+package in.in60minutes.beans;
+
+public class ExcelPresentation implements IReport {
+
+	@Override
+	public void getPresentation() {
+		// TODO Auto-generated method stub
+
+	}
+
+}

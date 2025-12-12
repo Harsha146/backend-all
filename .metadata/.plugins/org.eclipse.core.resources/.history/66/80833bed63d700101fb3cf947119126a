@@ -1,0 +1,17 @@
+package in.in60minutes.service;
+
+import org.springframework.stereotype.Service;
+
+import in.in60minutes.beans.IReport;
+
+@Service
+public class ReportService {
+	
+	private IReport report;
+	
+	public void getPresent() {
+		System.out.println("....." +report.getClass().getName());
+		report.getPresentation();
+	}
+
+}

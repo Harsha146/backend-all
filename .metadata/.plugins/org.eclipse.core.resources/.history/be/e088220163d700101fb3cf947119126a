@@ -1,0 +1,9 @@
+package in.in60minutes.beans;
+
+public class PdfPresentation {
+
+	public PdfPresentation() {
+		// TODO Auto-generated constructor stub
+	}
+
+}

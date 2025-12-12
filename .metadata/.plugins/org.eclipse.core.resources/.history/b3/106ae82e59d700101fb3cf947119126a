@@ -1,0 +1,9 @@
+package com.in60minutes;
+
+public class Robot {
+
+	public Robot() {
+		// TODO Auto-generated constructor stub
+	}
+
+}

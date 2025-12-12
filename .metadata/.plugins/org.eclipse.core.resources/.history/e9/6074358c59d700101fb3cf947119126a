@@ -1,0 +1,9 @@
+package com.in60minutes;
+
+public class UserDao {
+
+	public UserDao() {
+		System.out.println("UserDao :: Constructor");	
+	}
+
+}

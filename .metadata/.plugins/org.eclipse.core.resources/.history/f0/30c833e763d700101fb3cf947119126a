@@ -1,0 +1,10 @@
+package in.in60minutes.beans;
+
+public class ExcelPresentation implements IReport {
+
+	@Override
+	public void getPresentation() {
+		System.out.println("getPresentation");
+	}
+
+}

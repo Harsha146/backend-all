@@ -1,0 +1,11 @@
+package com.in60minutes;
+
+public class PetrolEngine implements Engine {
+
+	@Override
+	public int start() {
+		System.out.println("Petrole engine started...");
+		return 1;
+	}
+
+}

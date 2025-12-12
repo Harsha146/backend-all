@@ -1,0 +1,9 @@
+package com.in60minutes;
+
+public class UserService {
+
+	public UserService() {
+		System.out.println("UserService :: Constructor");	
+	}
+
+}

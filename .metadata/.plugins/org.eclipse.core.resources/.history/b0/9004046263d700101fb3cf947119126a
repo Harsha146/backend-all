@@ -1,0 +1,15 @@
+package in.in60minutes.beans;
+
+public class PdfPresentation implements IReport{
+
+	/*
+	 * public PdfPresentation() { // TODO Auto-generated constructor stub }
+	 */
+
+	@Override
+	public void getPresentation() {
+		System.out.println("PdfPresentation");
+		
+	}
+
+}

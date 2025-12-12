@@ -1,0 +1,18 @@
+package in.in60minutes.beans;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class PdfPresentation implements IReport{
+
+	/*
+	 * public PdfPresentation() { // TODO Auto-generated constructor stub }
+	 */
+
+	@Override
+	public void getPresentation() {
+		System.out.println("PdfPresentation");
+		
+	}
+
+}

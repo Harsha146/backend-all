@@ -1,0 +1,11 @@
+package com.in60minutes;
+
+public class DieselEngine implements Engine {
+
+	@Override
+	public int start() {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+}
