@@ -2,4 +2,5 @@
 <typeInfoHistroy>
     <typeInfo handle="=01-IOC-DI-Setter/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.in60minutes{Engine.java[Engine" modifiers="513" timestamp="1765439201329"/>
     <typeInfo handle="=06-ANNOTATION-AUTOWIRE/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;in.in60minutes.beans{IReport.java[IReport" modifiers="513" timestamp="1765548047998"/>
+    <typeInfo handle="=SB-PROJECT/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;in.in60minutes.service{StudentService.java[StudentService" modifiers="513" timestamp="1765699429542"/>
 </typeInfoHistroy>
